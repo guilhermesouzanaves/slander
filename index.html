@@ -1,0 +1,48 @@
+using System;
+using System.Diagnostics;
+using System.Windows.Forms;
+
+namespace MusicHub
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        void Abrir(string url)
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = url,
+                UseShellExecute = true
+            });
+        }
+
+        private void btnMusica1_Click(object sender, EventArgs e)
+        {
+            Abrir("https://youtu.be/nclqEBJIxWk");
+        }
+
+        private void btnMusica2_Click(object sender, EventArgs e)
+        {
+            Abrir("https://youtu.be/EbVV9FDxM4c");
+        }
+
+        private void btnMusica3_Click(object sender, EventArgs e)
+        {
+            Abrir("https://youtu.be/E65Tirzq4TQ");
+        }
+
+        private void btnMusica4_Click(object sender, EventArgs e)
+        {
+            Abrir("https://youtu.be/IKx9Cg0vhVI");
+        }
+
+        private void btnMusica5_Click(object sender, EventArgs e)
+        {
+            Abrir("https://youtu.be/utfhN9cv7II");
+        }
+    }
+}
